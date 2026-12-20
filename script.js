@@ -125,7 +125,7 @@ function encrypt(str) {
             enc = Encdec_Letnum.encode(letnum);
         }
 
-        if (i != 0) result += "/";
+        if (i != 0) result += "\\";
         result += enc;
     }
 
@@ -133,7 +133,7 @@ function encrypt(str) {
 }
 
 function decrypt(str) {
-    let parts = str.split("/");
+    let parts = str.split("\\");
     let result = "";
     for (let part of parts) {
         let letnum = Encdec_Letnum.decode(part);
