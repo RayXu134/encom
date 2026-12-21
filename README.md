@@ -1,5 +1,7 @@
 # Encom
 
+Link to the website: https://rayxu134.github.io/encom/
+
 A Simple Encrypter for Communication.
 
 This is just a toy encrypter, **DO NOT use for serious purpose.**
